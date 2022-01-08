@@ -17,9 +17,9 @@
 1. [Доступ к элементу списка по номеру](https://github.com/rbadmaev/TestTasks/wiki/%D0%9F%D1%8F%D1%82%D0%B0%D1%8F-%D0%B1%D1%83%D0%BA%D0%B2%D0%B0)
 
 
-### Циклы
+### 5 Циклы
 1. [Динамический треугольник](https://github.com/rbadmaev/TestTasks/wiki/%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D1%82%D1%80%D0%B5%D1%83%D0%B3%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA)
-1. Итерирование по списку
+1. [Итерирование по списку](https://github.com/rbadmaev/TestTasks/wiki/%D0%98%D1%82%D0%B5%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE-%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%B5)
 1. Функция range
 1. Итерирование по списку через индексы.
 1. Все варианты [угадайки](https://github.com/rbadmaev/TestTasks/wiki/%D0%A3%D0%B3%D0%B0%D0%B4%D0%B0%D0%B9%D0%BA%D0%B0)
