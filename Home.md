@@ -34,4 +34,4 @@
 
 ### 8 Классы
 1. [Привет от классов](https://github.com/rbadmaev/TestTasks/wiki/Привет-от-классов)
-
+1. [Магазин булочек на классах](https://github.com/rbadmaev/TestTasks/wiki/%22Магазин-булочек%22-на-классах)
