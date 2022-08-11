@@ -27,6 +27,7 @@
 
 ### 6 Функции
 1. [Магазин булочек](https://github.com/rbadmaev/TestTasks/wiki/Bun-shop)
+1. [Электронные часы](https://github.com/rbadmaev/TestTasks/wiki/Электронные-часы)
 
 ### 7 Задачи поиска
 1. [Отгадайка](https://github.com/rbadmaev/TestTasks/wiki/%D0%9E%D1%82%D0%B3%D0%B0%D0%B4%D0%B0%D0%B9%D0%BA%D0%B0)
